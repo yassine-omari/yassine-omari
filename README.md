@@ -1,4 +1,4 @@
-<img src="assets/hero.svg" width="100%" alt="yassine omari, developer">
+<img src="assets/banner.svg" width="100%" alt="yassine omari, developer">
 
 I build products end to end. On the side, I'm teaching my Mac to talk back.
 
