@@ -11,4 +11,6 @@ I build interfaces for the web. On the side, I'm teaching my Mac to talk back.
 <a href="https://github.com/yassine-omari/Oatmeal-LP"><img src="assets/oatmeal.svg" width="49%" alt="oatmeal"></a>
 </p>
 
+<img src="assets/contributions.svg" width="100%" alt="contributions over the last 12 months, played back as audio">
+
 <sub><a href="mailto:yassine.omari.dev@gmail.com">yassine.omari.dev@gmail.com</a></sub>
