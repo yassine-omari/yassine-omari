@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="150" viewBox="0 0 410 150" role="img" aria-label="oatmeal: one site, two themes">
+<style>
+  .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; }
+  .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  @keyframes spin { 0%,30% { transform: rotate(0); } 50%,80% { transform: rotate(180deg); } 100% { transform: rotate(360deg); } }.half { transform-origin: 336px 75px; animation: spin 4s cubic-bezier(.6,0,.2,1) infinite; }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<rect x=".5" y=".5" width="409" height="149" rx="16" fill="#09090b" stroke="#27272a"/>
+<text x="26" y="40" class="mono" font-size="12" fill="#52525b">06</text>
+<rect x="48" y="35" width="18" height="1.5" fill="#e879f9"/>
+<text x="26" y="92" class="sans" font-size="27" font-weight="650" letter-spacing="-.6" fill="#fafafa">oatmeal</text>
+<text x="26" y="118" class="mono" font-size="13" fill="#a1a1aa">one site, two themes</text>
+<g fill="none" stroke="#e879f9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="336" cy="75" r="26"/><path class="half" d="M336 49 a26 26 0 0 1 0 52 z" fill="#e879f9" stroke="none"/></g>
+</svg>

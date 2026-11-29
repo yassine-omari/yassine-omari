@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="150" viewBox="0 0 410 150" role="img" aria-label="macbook-3d: three.js + gsap">
+<style>
+  .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; }
+  .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  @keyframes open { 0%,10% { transform: scaleY(.06); } 35%,80% { transform: scaleY(1); } 100% { transform: scaleY(.06); } }.lid { transform-origin: 336px 94px; animation: open 4s cubic-bezier(.5,0,.2,1) infinite; }@keyframes on { 0%,30% { opacity: 0; } 45%,75% { opacity: .35; } 90%,100% { opacity: 0; } } .scr { opacity: 0; animation: on 4s ease-in-out infinite; }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<rect x=".5" y=".5" width="409" height="149" rx="16" fill="#09090b" stroke="#27272a"/>
+<text x="26" y="40" class="mono" font-size="12" fill="#52525b">05</text>
+<rect x="48" y="35" width="18" height="1.5" fill="#c084fc"/>
+<text x="26" y="92" class="sans" font-size="27" font-weight="650" letter-spacing="-.6" fill="#fafafa">macbook-3d</text>
+<text x="26" y="118" class="mono" font-size="13" fill="#a1a1aa">three.js + gsap</text>
+<g fill="none" stroke="#c084fc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><g class="lid"><rect x="302" y="44" width="68" height="46" rx="4"/><rect class="scr" x="308" y="50" width="56" height="34" rx="2" fill="#c084fc" stroke="none"/></g><path d="M292 98 h88 l-6 6 h-76 z"/></g>
+</svg>

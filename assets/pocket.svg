@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="150" viewBox="0 0 410 150" role="img" aria-label="pocket: a fintech landing">
+<style>
+  .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; }
+  .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  @keyframes draw { 0% { stroke-dashoffset: 100; } 45%,85% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: 0; opacity: 0; } }.line { stroke-dasharray: 100; animation: draw 4s ease-in-out infinite; }@keyframes pop { 0%,40% { opacity: 0; } 48%,85% { opacity: 1; } 100% { opacity: 0; } } .end { animation: pop 4s ease-in-out infinite; }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<rect x=".5" y=".5" width="409" height="149" rx="16" fill="#09090b" stroke="#27272a"/>
+<text x="26" y="40" class="mono" font-size="12" fill="#52525b">04</text>
+<rect x="48" y="35" width="18" height="1.5" fill="#a78bfa"/>
+<text x="26" y="92" class="sans" font-size="27" font-weight="650" letter-spacing="-.6" fill="#fafafa">pocket</text>
+<text x="26" y="118" class="mono" font-size="13" fill="#a1a1aa">a fintech landing</text>
+<g fill="none" stroke="#a78bfa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M292 104 h92" stroke="#27272a"/><path class="line" pathLength="100" d="M292 96 L306 88 L318 92 L332 74 L344 80 L358 60 L370 66 L384 46"/><circle class="end" cx="384" cy="46" r="4" fill="#a78bfa" stroke="none"/></g>
+</svg>

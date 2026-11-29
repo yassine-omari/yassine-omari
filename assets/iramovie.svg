@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="150" viewBox="0 0 410 150" role="img" aria-label="iramovie: movies, but social">
+<style>
+  .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; }
+  .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  @keyframes slide { to { transform: translateX(-24px); } } .strip { animation: slide 1.4s linear infinite; }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<rect x=".5" y=".5" width="409" height="149" rx="16" fill="#09090b" stroke="#27272a"/>
+<text x="26" y="40" class="mono" font-size="12" fill="#52525b">01</text>
+<rect x="48" y="35" width="18" height="1.5" fill="#22d3ee"/>
+<text x="26" y="92" class="sans" font-size="27" font-weight="650" letter-spacing="-.6" fill="#fafafa">iramovie</text>
+<text x="26" y="118" class="mono" font-size="13" fill="#a1a1aa">movies, but social</text>
+<g fill="none" stroke="#22d3ee" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><clipPath id="win"><rect x="290" y="44" width="92" height="62" rx="8"/></clipPath><rect x="290" y="44" width="92" height="62" rx="8" stroke="#27272a"/><g clip-path="url(#win)"><g class="strip"><rect x="282" y="62" width="16" height="26" rx="2"/><rect x="287" y="51" width="6" height="4" rx="1" fill="#22d3ee" stroke="none"/><rect x="287" y="95" width="6" height="4" rx="1" fill="#22d3ee" stroke="none"/><rect x="306" y="62" width="16" height="26" rx="2"/><rect x="311" y="51" width="6" height="4" rx="1" fill="#22d3ee" stroke="none"/><rect x="311" y="95" width="6" height="4" rx="1" fill="#22d3ee" stroke="none"/><rect x="330" y="62" width="16" height="26" rx="2"/><rect x="335" y="51" width="6" height="4" rx="1" fill="#22d3ee" stroke="none"/><rect x="335" y="95" width="6" height="4" rx="1" fill="#22d3ee" stroke="none"/><rect x="354" y="62" width="16" height="26" rx="2"/><rect x="359" y="51" width="6" height="4" rx="1" fill="#22d3ee" stroke="none"/><rect x="359" y="95" width="6" height="4" rx="1" fill="#22d3ee" stroke="none"/><rect x="378" y="62" width="16" height="26" rx="2"/><rect x="383" y="51" width="6" height="4" rx="1" fill="#22d3ee" stroke="none"/><rect x="383" y="95" width="6" height="4" rx="1" fill="#22d3ee" stroke="none"/><rect x="402" y="62" width="16" height="26" rx="2"/><rect x="407" y="51" width="6" height="4" rx="1" fill="#22d3ee" stroke="none"/><rect x="407" y="95" width="6" height="4" rx="1" fill="#22d3ee" stroke="none"/></g></g></g>
+</svg>
