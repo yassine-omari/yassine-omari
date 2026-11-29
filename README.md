@@ -1,6 +1,6 @@
-<img src="assets/hero.svg" width="100%" alt="yassine omari, frontend developer">
+<img src="assets/hero.svg" width="100%" alt="yassine omari, developer">
 
-I build interfaces for the web. On the side, I'm teaching my Mac to talk back.
+I build products end to end. On the side, I'm teaching my Mac to talk back.
 
 <p>
 <a href="https://github.com/yassine-omari/iramovie"><img src="assets/iramovie.svg" width="49%" alt="iramovie"></a>
